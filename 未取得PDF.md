@@ -236,3 +236,14 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - Dastagir K 2026 Plast Reconstr Surg Glob Open
 - Takagi S 2026 Plast Reconstr Surg Glob Open
 - Laborde KJ 1982 J Hand Surg Am
+
+## 2026-11-30 取り込み分（本文PDF未取得・4件）
+
+- **Deng IY 2026 Microsurgery**
+  - https://doi.org/10.1002/micr.70355（PDF未取得、抄録ベース）
+- **Sandelski MM 2026 Microsurgery**
+  - https://doi.org/10.1002/micr.70363（PDF未取得、抄録ベース）
+- **Zurfluh C 2026 J Plast Reconstr Aesthet Surg**
+  - https://doi.org/10.1016/j.bjps.2026.11.023（PDF未取得、抄録ベース）
+- **Knoedler S 2026 Microsurgery**
+  - https://doi.org/10.1002/micr.70360（PDF未取得、抄録ベース）
