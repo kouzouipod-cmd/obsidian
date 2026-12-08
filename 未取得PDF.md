@@ -2,7 +2,7 @@
 
 pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手で編集しない。
 
-生成: 2026-11-03 11:18  ／  全 124 件中 **取得済み 80 件**
+生成: 2026-12-08 15:31  ／  全 137 件中 **取得済み 89 件**
 
 ## 私が取得できる（PMC掲載）— 3 件
 
@@ -15,13 +15,16 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Sampathirao LMCSR 2013 Craniomaxillofac Trauma Reconstr** — PMC3721007（全文テキストは取得済み）
   - `C:\Users\user\claude\papers\maxillary_reconstruction\fulltext\Sampathirao_2013_orbital_floor_reconstruction_free_flaps_after_maxillectomy_CMTR.pdf`
 
-## ユーザーにお願いする（購読誌・PMC収載なし）— 37 件
+## ユーザーにお願いする（購読誌・PMC収載なし）— 41 件
 
 機関アクセスでダウンロードし、下のパスに置く。ファイル名はこのとおりにすること。
 
 - **Brown T 2026 Aesthetic Plast Surg**
   - https://doi.org/10.1007/s00266-026-06365-2
   - `C:\Users\user\claude\papers\breast_general\fulltext\Brown_2026_capsulectomy_implant_removal_framework_APS.pdf`
+- **Knoedler S 2026 Microsurgery**
+  - https://doi.org/10.1002/micr.70360
+  - `C:\Users\user\claude\papers\breast_general\fulltext\Knoedler_2026_bipedicled_DIEP_Microsurgery.pdf`
 - **Abernethy ML 1995 J Rheumatol**
   - https://pubmed.ncbi.nlm.nih.gov/7562777/
   - `C:\Users\user\claude\papers\caps_freeflap\fulltext\Abernethy_1995_widespread_cutaneous_necrosis_initial_APS_JRheumatol.pdf`
@@ -34,6 +37,9 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Al-Qurayshi Z 2026 Head Neck**
   - https://doi.org/10.1002/hed.70502
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\AlQurayshi_2026_parascapular_laryngectomy_HeadNeck.pdf`
+- **Deng IY 2026 Microsurgery**
+  - https://doi.org/10.1002/micr.70355
+  - `C:\Users\user\claude\papers\head_neck_general\fulltext\Deng_2026_postoperative_radiation_flap_volume_Microsurgery.pdf`
 - **Eichhorn S 2026 Eur Arch Otorhinolaryngol**
   - https://doi.org/10.1007/s00405-026-10583-4
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Eichhorn_2026_oropharyngeal_carcinoma_inpatient_EHR_Germany_EurArchOtorhinolaryngol.pdf`
@@ -55,6 +61,9 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Ramchandani JP 2026 Br J Oral Maxillofac Surg**
   - https://doi.org/10.1016/j.bjoms.2026.07.009
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Ramchandani_2026_ICG_flap_perfusion_review_BJOMS.pdf`
+- **Sandelski MM 2026 Microsurgery**
+  - https://doi.org/10.1002/micr.70363
+  - `C:\Users\user\claude\papers\head_neck_general\fulltext\Sandelski_2026_transoral_mandible_Microsurgery.pdf`
 - **Urken ML 1998 Arch Otolaryngol Head Neck Surg**
   - https://doi.org/10.1001/archotol.124.1.46
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Urken_1998_oromandibular_reconstruction_210cases_ArchOtolaryngol.pdf`
@@ -76,6 +85,9 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Suzuki Y 2026 Plast Reconstr Surg**
   - https://doi.org/10.1097/PRS.0000000000013495
   - `C:\Users\user\claude\papers\lymphedema_general\fulltext\Suzuki_2026_wire_guided_proximal_lymphatics_PRS.pdf`
+- **Zurfluh C 2026 J Plast Reconstr Aesthet Surg**
+  - https://doi.org/10.1016/j.bjps.2026.11.023
+  - `C:\Users\user\claude\papers\lymphedema_general\fulltext\Zurfluh_2026_melanoma_immediate_LVA_JPRAS.pdf`
 - **Arcuri F 2026 J Craniofac Surg**
   - https://doi.org/10.1097/SCS.0000000000013472
   - `C:\Users\user\claude\papers\maxillary_reconstruction\fulltext\Arcuri_2026_oronasal_communication_classification_algorithm_JCraniofacSurg.pdf`
@@ -144,7 +156,6 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
   - https://pubmed.ncbi.nlm.nih.gov/1896529/
   - 1989年・1991年のPlast Reconstr Surg。Ovidの機関アクセスが電子化以前の巻号に及ばない。2026-09-15にユーザーが試みて不可。必要ならILL（図書館の文献複写依頼）。1991年はdiscussion(586-7)も併せて依頼すること。
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Hidalgo_1991_aesthetic_bone_shaping_mandible_PRS.pdf`
-
 - **Keane K 2026 bioRxiv**
   - https://doi.org/10.64898/2026.08.04.742795
   - PMCにPDFなし（プレプリント）。全文はbioRxivで公開。
@@ -154,7 +165,7 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
   - 自動取得保留（2026-11-03）。PMC PDFがreCAPTCHAを表示したため停止。出版社PDFも取得できず。PDF不存在とは判断していない。PMC HTML/PubMed MCPで全文確認済み（CC BY-NC-ND 4.0）。アクセス可能になればPDFを確認して添付する。
   - `C:\Users\user\claude\papers\lymphedema_general\fulltext\Suzuki_2027_digital_lymphatics_photoacoustic_JPRASOpen.pdf`
 
-## 取得済み — 80 件
+## 取得済み — 89 件
 
 - Asai E 2010 Microsurgery
 - Davison SP 2009 Plast Reconstr Surg
@@ -199,7 +210,10 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - Maglitto F 2026 J Clin Med
 - Matsuura N 2026 J Plast Reconstr Surg
 - Molinero-Mourelle P 2026 J Prosthet Dent
+- Moradi A 2026 World J Plast Surg
 - Nguyen DH 2026 Arch Plast Surg
+- Panchal K 2026 Front Oncol
+- Shetty D 2026 J Maxillofac Oral Surg
 - Soh HY 2026 Oral Maxillofac Surg
 - Stigger T 2026 JPRAS Open
 - Takeshima E 2026 Plast Reconstr Surg Glob Open
@@ -208,9 +222,11 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - Vuppala R 2026 World J Otorhinolaryngol Head Neck Surg
 - Zou H 2026 Medicina (Kaunas)
 - Fabi A 2026 Plast Reconstr Surg Glob Open
+- Griffith A 2026 Plast Surg (Oakv)
 - Hara H 2026 Plast Reconstr Surg Glob Open
 - Hara H 2026 J Plast Reconstr Surg
 - Lilja C 2026 JPRAS Open
+- Shi W 2027 JPRAS Open
 - Sun K 2026 Front Aging Neurosci
 - Badhey AK 2020 Semin Plast Surg
 - Brown JS 2010 Lancet Oncol
@@ -235,15 +251,8 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - Yamamoto Y 2004 Head Neck
 - Dastagir K 2026 Plast Reconstr Surg Glob Open
 - Takagi S 2026 Plast Reconstr Surg Glob Open
+- Godbe KN 2023 Plast Reconstr Surg Glob Open
+- Khamashta-Ledezma L 2017 J Istanb Univ Fac Dent
+- Morawska-Kochman M 2019 Adv Clin Exp Med
+- Reyneke JP 2002 Br J Oral Maxillofac Surg
 - Laborde KJ 1982 J Hand Surg Am
-
-## 2026-11-30 取り込み分（本文PDF未取得・4件）
-
-- **Deng IY 2026 Microsurgery**
-  - https://doi.org/10.1002/micr.70355（PDF未取得、抄録ベース）
-- **Sandelski MM 2026 Microsurgery**
-  - https://doi.org/10.1002/micr.70363（PDF未取得、抄録ベース）
-- **Zurfluh C 2026 J Plast Reconstr Aesthet Surg**
-  - https://doi.org/10.1016/j.bjps.2026.11.023（PDF未取得、抄録ベース）
-- **Knoedler S 2026 Microsurgery**
-  - https://doi.org/10.1002/micr.70360（PDF未取得、抄録ベース）
