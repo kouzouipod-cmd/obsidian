@@ -21,6 +21,7 @@ topic_ja: 顎顔面外科・顎矯正手術
 
 
 # 1 AI要約
+![[90_attachments/__a/infographic.png]]
 
 ## 要約
 
