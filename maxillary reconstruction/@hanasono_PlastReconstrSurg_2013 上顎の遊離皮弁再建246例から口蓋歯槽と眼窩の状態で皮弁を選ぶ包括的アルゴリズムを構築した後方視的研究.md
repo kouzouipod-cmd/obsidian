@@ -25,6 +25,7 @@ topic_ja: '上顎・中顔面再建'
 > https://doi.org/10.1097/PRS.0b013e3182729e73
 
 # 1 AI要約
+![[90_attachments/hanasono_PlastReconstrSurg_2013/infographic.png]]
 
 
 ## 要約

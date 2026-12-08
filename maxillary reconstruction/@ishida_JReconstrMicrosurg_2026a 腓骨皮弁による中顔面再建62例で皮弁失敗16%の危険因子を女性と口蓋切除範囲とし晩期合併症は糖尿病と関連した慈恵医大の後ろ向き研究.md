@@ -25,6 +25,7 @@ topic_ja: '上顎・中顔面再建'
 > https://doi.org/10.1055/a-2555-2169
 
 # 1 AI要約
+![[90_attachments/ishida_JReconstrMicrosurg_2026a/infographic.png]]
 
 
 ## 要約

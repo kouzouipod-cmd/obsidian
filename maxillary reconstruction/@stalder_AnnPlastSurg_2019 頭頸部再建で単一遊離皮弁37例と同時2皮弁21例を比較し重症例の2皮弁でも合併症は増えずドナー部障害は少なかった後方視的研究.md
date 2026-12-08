@@ -25,6 +25,7 @@ topic_ja: '上顎・中顔面再建'
 > https://doi.org/10.1097/SAP.0000000000001713
 
 # 1 AI要約
+![[90_attachments/stalder_AnnPlastSurg_2019/infographic.png]]
 
 
 ## 要約

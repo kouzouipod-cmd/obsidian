@@ -23,6 +23,7 @@ topic_ja: '顎顔面外科・顎矯正手術'
 > https://doi.org/10.1016/S0266-4356(02)00147-X
 
 # 1 AI要約
+![[90_attachments/reyneke_BritishJournalofOralandMaxillofacialSurgery_2002/infographic.png]]
 
 
 ## 要約

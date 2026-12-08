@@ -23,6 +23,7 @@ topic_ja: '頭頸部再建 一般'
 > https://doi.org/10.1002/hed.70573
 
 # 1 AI要約
+![[90_attachments/chen_Head&Neck_2026/infographic.png]]
 
 
 ## 要約

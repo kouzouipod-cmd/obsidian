@@ -23,6 +23,7 @@ topic_ja: '頭頸部再建 一般'
 > https://doi.org/10.1177/19160216251406523
 
 # 1 AI要約
+![[90_attachments/alzadjali_JournalofOtolaryngology-Head&NeckSurgery_2026/infographic.png]]
 
 
 ## 要約

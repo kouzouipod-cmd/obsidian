@@ -22,6 +22,7 @@ topic_ja: '顎顔面外科・顎矯正手術'
 > https://doi.org/10.17096/jiufd.09789
 
 # 1 AI要約
+![[90_attachments/khamashta-ledezma_JournalofIstanbulUniversityFacultyofDentistry_2017/infographic.png]]
 
 
 ## 要約

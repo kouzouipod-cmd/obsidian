@@ -23,6 +23,7 @@ topic_ja: '頭頸部再建 一般'
 > https://doi.org/10.1007/s12663-021-01589-y
 
 # 1 AI要約
+![[90_attachments/shetty_JournalofMaxillofacialandOralSurgery_2026/infographic.png]]
 
 
 ## 要約

@@ -25,6 +25,7 @@ topic_ja: '上顎・中顔面再建'
 > https://doi.org/10.1055/s-0033-1343777
 
 # 1 AI要約
+![[90_attachments/sampathirao_CraniomaxillofacTraumaReconstr_2013/infographic.png]]
 
 
 ## 要約

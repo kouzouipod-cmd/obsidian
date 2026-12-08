@@ -22,6 +22,7 @@ topic_ja: '頭頸部再建 一般'
 > https://doi.org/10.1055/a-3012-8993
 
 # 1 AI要約
+![[90_attachments/kim_FacialPlasticSurgery_2026a/infographic.png]]
 
 
 ## 要約

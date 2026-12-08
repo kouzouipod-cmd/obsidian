@@ -23,6 +23,7 @@ topic_ja: '頭頸部再建 一般'
 > https://doi.org/10.1002/jso.70267
 
 # 1 AI要約
+![[90_attachments/hidaka_J.Surg.Oncol._/infographic.png]]
 
 
 ## 要約

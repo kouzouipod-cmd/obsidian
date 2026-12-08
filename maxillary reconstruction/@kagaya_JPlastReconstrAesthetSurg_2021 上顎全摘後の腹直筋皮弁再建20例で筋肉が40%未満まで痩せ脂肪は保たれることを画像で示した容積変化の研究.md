@@ -25,6 +25,7 @@ topic_ja: '上顎・中顔面再建'
 > https://doi.org/10.1016/j.bjps.2021.05.021
 
 # 1 AI要約
+![[90_attachments/kagaya_JPlastReconstrAesthetSurg_2021/infographic.png]]
 
 
 ## 要約

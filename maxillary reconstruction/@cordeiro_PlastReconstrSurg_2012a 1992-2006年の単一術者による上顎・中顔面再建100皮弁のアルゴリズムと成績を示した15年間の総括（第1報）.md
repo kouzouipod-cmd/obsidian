@@ -25,6 +25,7 @@ topic_ja: '上顎・中顔面再建'
 > https://doi.org/10.1097/PRS.0b013e318221dca4
 
 # 1 AI要約
+![[90_attachments/cordeiro_PlastReconstrSurg_2012a/infographic.png]]
 
 
 ## 要約

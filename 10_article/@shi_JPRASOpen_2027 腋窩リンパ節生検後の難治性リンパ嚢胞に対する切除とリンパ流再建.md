@@ -23,6 +23,7 @@ topic_ja: 'リンパ浮腫・LVA 一般'
 > https://doi.org/10.1016/j.jpra.2026.11.007
 
 # 1 AI要約
+![[90_attachments/shi_JPRASOpen_2027/infographic.png]]
 
 
 ## 要約

@@ -23,6 +23,7 @@ topic_ja: '頭頸部再建 一般'
 > https://doi.org/10.66224/wjps.16.2.94
 
 # 1 AI要約
+![[90_attachments/moradi_WorldJPlastSurg_2026/infographic.png]]
 
 
 ## 要約

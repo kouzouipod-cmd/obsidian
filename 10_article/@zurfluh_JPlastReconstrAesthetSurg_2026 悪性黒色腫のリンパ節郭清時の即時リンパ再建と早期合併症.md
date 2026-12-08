@@ -23,6 +23,7 @@ topic_ja: 'リンパ浮腫・LVA 一般'
 > https://doi.org/10.1016/j.bjps.2026.11.023
 
 # 1 AI要約
+![[90_attachments/zurfluh_JPlastReconstrAesthetSurg_2026/infographic.png]]
 
 
 ## 要約
