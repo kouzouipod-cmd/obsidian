@@ -1,17 +1,17 @@
 ---
-citekey: "__a"
-dateread: '2026-12-08'
-read: false
+citekey: __a
+dateread: 2026-12-08
+read: true
 topic: orthognathic_surgery
 domain: craniofacial
-title: 'Transoral Septoplasty before Le Fort I Downfracture: A Novel Functional Rhinoplasty Technique'
-first_author: 'Godbe KN'
+title: "Transoral Septoplasty before Le Fort I Downfracture: A Novel Functional Rhinoplasty Technique"
+first_author: Godbe KN
 year: 2023
-journal: 'Plast Reconstr Surg Glob Open'
-design: '技術報告（7例施行・1例詳述）'
+journal: Plast Reconstr Surg Glob Open
+design: 技術報告（7例施行・1例詳述）
 n: 7
-domain_ja: '頭蓋顎顔面'
-topic_ja: '顎顔面外科・顎矯正手術'
+domain_ja: 頭蓋顎顔面
+topic_ja: 顎顔面外科・顎矯正手術
 ---
  > [!Data]
 > **PDF**

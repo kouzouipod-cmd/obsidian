@@ -40,6 +40,8 @@ views:
       - domain_ja
       - dateread
     sort:
+      - property: read
+        direction: ASC
       - property: dateread
         direction: DESC
     columnSize:
@@ -107,5 +109,7 @@ views:
       - topic_ja
       - dateread
     sort:
+      - property: dateread
+        direction: DESC
       - property: first_author
         direction: ASC
