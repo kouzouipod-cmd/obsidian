@@ -43,7 +43,7 @@ views:
       - property: dateread
         direction: DESC
     columnSize:
-      file.name: 400
+      file.name: 679
       note.design: 130
       note.domain_ja: 128
   - type: table

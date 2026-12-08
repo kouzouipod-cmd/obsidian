@@ -73,6 +73,8 @@ Zotero Integration と同じ形式で出力する**ので、プラグインを�
 
 ## 3. AI要約の書式（固定）
 
+内容の詳しさは、Shettyの下顎枝仮固定とGodbeのLe Fort Iの更新後ノートを標準とする。本文・図表から対象、手技の順序と狙い、結果（分母・時点）、適用条件と限界まで記載する。PDFが後から届いた場合も要約を更新する。詳しくは `paper-import/references/note-writing.md` §4。
+
 `# 1 AI要約` の下は必ずこの構成。増減させない。
 
 ```
@@ -241,63 +243,14 @@ Zoteroが生成・再生成する領域。手で直すと次回の再生成で�
 > スキル **`paper-import`**（`C:\Users\user\claude\.claude\skills\paper-import\`）にまとめてある。
 > 論文を取り込むときはそれに従う。**食い違いがあれば、この節（CLAUDE.md）を優先する。**
 
-**まずアクセス種別を判定し、ルートを分ける。** PubMedのメタデータに `pmc` があるかで決まる。
+**最初にPDFの取得を試す。** PubMedのPMCIDは公開保証ではない。公開日・エンバーゴを確認し、出版社の公開PDF、公開済みPMC、機関リポジトリ／著者公開版、ユーザーが利用できる機関アクセスの順に、使える経路を当たる。添付済みPDF・Zotero・Downloads・既存のfulltextも先に照合し、同じPDFを再取得しない。PDFを開ける既存の機関セッションがあれば使う。新規ログイン・有料購入・アクセス制限の回避はしない。
 
-### ルートA — PMC掲載・オープンアクセス（ユーザーの操作は不要）
+- PDFは先頭の形式に加えて1ページ目の題名・DOIを確認し、既定の場所に保存する。ObsidianのPDFリンクとZotero添付の有無は別々に検証し、確認できたものだけ報告する。HTMLや抄録をPDFとして扱わない。新規登録は可能ならPDF確保後にRISを作る。
+- **取得できない論文は、その時点でユーザーに短く知らせる。** 一覧や最終報告まで待たない。複数件なら同じ調査で判明した分をまとめ、論文名・理由（購読、公開待ち、機関ログインなど）・DOI／出版社リンクと、必要なら具体的な次の操作を添える。報告後も書誌の登録と取得できた本文・抄録での暫定作業は進める。
+- PDFがなくても正規のHTML全文が読めれば本文に基づいて要約し、「PDF未取得／HTML本文確認」と明記。抄録のみなら「抄録ベース」、題名と書誌のみなら「書誌のみ・転帰等未確認」と区別する。
+- CAPTCHAやダウンロード確認が要る場合は、その環境で認められた正規の手順に従う。Cookieやトークンを抽出・転用しない。取得困難が確定しているものは理由を文献メモに残す。
 
-**順序を守ること。** PDFを先に取ってからRISを作れば、Zoteroが取り込み時に
-`L1` タグで自動添付する。逆順だと添付が手作業になる。
-
-1. 書誌を取得し `papers\<topic>\library.json` に追記
-   （`relevance`・`arm`・`authors_full` を必ず埋める）
-2. **PDFを取得** — `fetch_pmc_pdf.ps1` を使い `fulltext\<libid>.pdf` に置く。
-
-   PMCのPDF URLは素で叩くと **1817バイトのJS中間ページ**が返る（proof-of-work式のbot対策）。
-   ブラウザで一度PDFのURLを開いてJSを走らせると `cloudpmc-viewer-pow` Cookie が発行され、
-   以後は `curl.exe` でも取れる。**Cookieはセッション単位で論文ごとではない。一度取れば使い回せる。**
-
-   ```
-   1. navigate https://pmc.ncbi.nlm.nih.gov/articles/<PMCID>/pdf/
-      → 「Preparing to download ...」が出て記事ページに戻る。この時点でCookieが入る
-   2. javascript_tool で document.cookie を読む
-   3. pwsh -File fetch_pmc_pdf.ps1 -PmcId <PMCID> -Out <path> -Cookie "<document.cookie>"
-   ```
-
-   スクリプトが magic bytes を検査して落ちるが、**1ページ目を `pdftotext -f 1 -l 1` で
-   目視照合する**こと（別論文のPDFを掴んでいないか）。
-   出版社が直接PDFを配っている場合（Frontiers など）はそちらのほうが早い。
-3. **全文テキストも取る** — `fetch_pmc_fulltext.ps1`。
-   抄録に無い数値（追跡期間・欠損サイズ・骨長・救済手術の有無）はここにある。
-   保存前に `<license>` を確認し、CC-BY等でなければ要約作成にのみ使う
-4. 追加分RISを作る — `export_ris_subset.ps1`（**`-Command` で呼ぶこと**）
-5. **Zoteroへ取り込む。コレクションを判定して指定する**（次項参照）
-
-```bash
-pwsh -File C:\Users\user\claude\papers\zotero_import.ps1 -Ris <path> -Collection "Head & Neck"
-```
-
-### ⚠️ Ovid の論文はルートBを使わない
-
-DOIが `10.1097/` で始まる論文（Wolters Kluwer / Ovid。PRS、Ann Plast Surg、PRS-GO など）は、
-**Zotero Connector が論文として認識せずウェブページとして保存する。**
-citekey が `_Ovid_` になり、添付もPDFでなくHTMLになる。2026-09-08と09-09に2回発生。
-
-→ **RIS経由（ルートA の手順4-5）で取り込む。** PDFはユーザーが別途ダウンロードして
-`fulltext\<libid>.pdf` に置く。
-
-### ルートB — 有料誌（PDFはユーザーが1キーで取る）
-
-**Zotero Connectorは私からは起動できない。** 拡張のショートカットはブラウザ本体が
-処理するため、CDP経由のキー入力（`computer` の key）は届かない。2026-09-08に実測で確認済み。
-拡張アイコンもツールバー上にありページ操作ツールでは押せない。
-
-1. 書誌を `library.json` に追記（ルートAと同じ）
-2. **Chromeでその論文のページを開くところまでやる。**
-   ユーザーは表示されたページで **Ctrl+Shift+S** を押すだけ。
-   コネクタが機関セッションを使ってPDFごとZoteroに保存する
-3. 取り込みを待ち、`zotero.bib` の更新を確認する。
-   **私が `/connector/import` を叩いてはいけない** — コネクタ保存と重複する
-4. PDFが取れなかった場合は抄録ベースで進め、ノートにその旨を明記する
+Zoteroへの登録経路と手順は `paper-import` の Step 3–6 に従う。Wolters Kluwer / Ovid（DOIが `10.1097/`）はコネクタで書誌が崩れるため、新規書誌はRIS経由。既存アイテムを重複登録しない。
 
 ### 共通（ルートA・Bとも）
 
