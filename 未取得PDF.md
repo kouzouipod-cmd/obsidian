@@ -2,7 +2,7 @@
 
 pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手で編集しない。
 
-生成: 2026-12-08 15:31  ／  全 137 件中 **取得済み 89 件**
+生成: 2026-12-08 15:40  ／  全 140 件中 **取得済み 89 件**
 
 ## 私が取得できる（PMC掲載）— 3 件
 
@@ -15,7 +15,7 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Sampathirao LMCSR 2013 Craniomaxillofac Trauma Reconstr** — PMC3721007（全文テキストは取得済み）
   - `C:\Users\user\claude\papers\maxillary_reconstruction\fulltext\Sampathirao_2013_orbital_floor_reconstruction_free_flaps_after_maxillectomy_CMTR.pdf`
 
-## ユーザーにお願いする（購読誌・PMC収載なし）— 41 件
+## ユーザーにお願いする（購読誌・PMC収載なし）— 44 件
 
 機関アクセスでダウンロードし、下のパスに置く。ファイル名はこのとおりにすること。
 
@@ -37,6 +37,12 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Al-Qurayshi Z 2026 Head Neck**
   - https://doi.org/10.1002/hed.70502
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\AlQurayshi_2026_parascapular_laryngectomy_HeadNeck.pdf`
+- **Al Zadjali F 2026 J Otolaryngol Head Neck Surg**
+  - https://doi.org/10.1177/19160216251406523
+  - `C:\Users\user\claude\papers\head_neck_general\fulltext\AlZadjali_2026_early_flap_failure_JOHNS.pdf`
+- **Chen Q 2026 Head Neck**
+  - https://doi.org/10.1002/hed.70573
+  - `C:\Users\user\claude\papers\head_neck_general\fulltext\Chen_2026_neoadjuvant_immunotherapy_fibula_HeadNeck.pdf`
 - **Deng IY 2026 Microsurgery**
   - https://doi.org/10.1002/micr.70355
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Deng_2026_postoperative_radiation_flap_volume_Microsurgery.pdf`
@@ -46,6 +52,9 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - **Gao H 2026 Head Neck**
   - https://doi.org/10.1002/hed.70481
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Gao_2026_vasopressor_fluid_oral_cavity_free_flap_HeadNeck.pdf`
+- **Kim ML 2026 Facial Plast Surg**
+  - https://doi.org/10.1055/a-3012-8993
+  - `C:\Users\user\claude\papers\head_neck_general\fulltext\Kim_2026_facial_vsp_FPS.pdf`
 - **Kondo A 2025 J Plast Reconstr Aesthet Surg**
   - https://doi.org/10.1016/j.bjps.2024.11.058
   - `C:\Users\user\claude\papers\head_neck_general\fulltext\Kondo_2025_jejunal_vessel_position_JPRAS.pdf`
