@@ -2,7 +2,7 @@
 
 pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手で編集しない。
 
-生成: 2026-12-08 15:40  ／  全 140 件中 **取得済み 89 件**
+生成: 2026-12-09 16:30  ／  全 141 件中 **取得済み 90 件**
 
 ## 私が取得できる（PMC掲載）— 3 件
 
@@ -174,7 +174,7 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
   - 自動取得保留（2026-11-03）。PMC PDFがreCAPTCHAを表示したため停止。出版社PDFも取得できず。PDF不存在とは判断していない。PMC HTML/PubMed MCPで全文確認済み（CC BY-NC-ND 4.0）。アクセス可能になればPDFを確認して添付する。
   - `C:\Users\user\claude\papers\lymphedema_general\fulltext\Suzuki_2027_digital_lymphatics_photoacoustic_JPRASOpen.pdf`
 
-## 取得済み — 89 件
+## 取得済み — 90 件
 
 - Asai E 2010 Microsurgery
 - Davison SP 2009 Plast Reconstr Surg
@@ -259,6 +259,7 @@ pwsh -File C:\Users\user\claude\papers\pdf_status.ps1 で再生成する。手�
 - Xu Y 2023 Front Bioeng Biotechnol
 - Yamamoto Y 2004 Head Neck
 - Dastagir K 2026 Plast Reconstr Surg Glob Open
+- Matsumoto H 2019 Plast Reconstr Surg
 - Takagi S 2026 Plast Reconstr Surg Glob Open
 - Godbe KN 2023 Plast Reconstr Surg Glob Open
 - Khamashta-Ledezma L 2017 J Istanb Univ Fac Dent

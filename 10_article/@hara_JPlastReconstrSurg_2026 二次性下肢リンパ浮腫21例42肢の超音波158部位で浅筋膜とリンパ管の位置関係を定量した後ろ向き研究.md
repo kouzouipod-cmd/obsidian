@@ -5,6 +5,12 @@ citekey: "hara_JPlastReconstrSurg_2026"
 dateread: '2026-10-09'
 read: false
 topic: lymphedema_general
+pmid: '42835490'
+pmcid: 'PMC13635424'
+doi: '10.53045/jprs.2025-0106'
+published_online: '2025-12-06'
+zotero_item_key: 'KTVVKB4R'
+domain: lymphedema
 title_ja: '二次性下肢リンパ浮腫21例42肢の超音波158部位で浅筋膜とリンパ管の位置関係を定量した後ろ向き研究'
 title: 'Echoes of Fascia: Ultrasound Mapping of Superficial Fascia and Lymphatic Vessels in Lymphedematous Limbs'
 first_author: 'Hara H'
@@ -14,12 +20,6 @@ design: '後ろ向き超音波観察研究'
 n: 21
 domain_ja: 'リンパ浮腫・LVA'
 topic_ja: 'リンパ浮腫・LVA 一般'
-pmid: '42835490'
-pmcid: 'PMC13635424'
-doi: '10.53045/jprs.2025-0106'
-published_online: '2025-12-06'
-zotero_item_key: 'KTVVKB4R'
-domain: lymphedema
 ---
 > [!Data]
 > **PDF**

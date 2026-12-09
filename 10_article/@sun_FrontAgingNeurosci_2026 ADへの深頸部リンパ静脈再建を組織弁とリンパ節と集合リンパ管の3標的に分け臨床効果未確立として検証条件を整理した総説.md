@@ -5,21 +5,20 @@ citekey: "sun_FrontAgingNeurosci_2026"
 dateread: '2026-10-09'
 read: false
 topic: lymphedema_general
-title_ja: 'ADへの深頸部リンパ静脈再建を組織弁とリンパ節と集合リンパ管の3標的に分け臨床効果未確立として検証条件を整理した総説'
-title: 'Deep cervical lymphovenous reconstruction in Alzheimer''s disease: three target-defined interfaces with distinct mechanistic implications'
-first_author: 'Sun K'
-year: 2026
-journal: 'Front Aging Neurosci'
-design: 'ナラティブレビュー'
-n: 
-domain_ja: 'リンパ浮腫・LVA'
-topic_ja: 'リンパ浮腫・LVA 一般'
 pmid: '42840558'
 pmcid: 'PMC13639401'
 doi: '10.3389/fnagi.2026.1945322'
 published_online: '2026-09-22'
 zotero_item_key: 'YS8CMISD'
 domain: lymphedema
+title_ja: 'ADへの深頸部リンパ静脈再建を組織弁とリンパ節と集合リンパ管の3標的に分け臨床効果未確立として検証条件を整理した総説'
+title: 'Deep cervical lymphovenous reconstruction in Alzheimer''s disease: three target-defined interfaces with distinct mechanistic implications'
+first_author: 'Sun K'
+year: 2026
+journal: 'Front Aging Neurosci'
+design: 'ナラティブレビュー'
+domain_ja: 'リンパ浮腫・LVA'
+topic_ja: 'リンパ浮腫・LVA 一般'
 ---
 > [!Data]
 > **PDF**

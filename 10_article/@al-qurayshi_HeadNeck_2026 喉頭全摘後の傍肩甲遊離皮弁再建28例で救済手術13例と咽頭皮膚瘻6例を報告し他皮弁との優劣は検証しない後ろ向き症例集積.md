@@ -5,6 +5,12 @@ citekey: "al-qurayshi_HeadNeck_2026"
 dateread: '2026-10-09'
 read: false
 topic: head_neck_general
+pmid: '42839736'
+pmcid: ''
+doi: '10.1002/hed.70502'
+published_online: '2026-10-06'
+zotero_item_key: '2LH7MDWF'
+domain: head_neck
 title_ja: '喉頭全摘後の傍肩甲遊離皮弁再建28例で救済手術13例と咽頭皮膚瘻6例を報告し他皮弁との優劣は検証しない後ろ向き症例集積'
 title: 'Reconstruction of Total Laryngectomy Defect Using Parascapular Free Flap: Case Series'
 first_author: 'Al-Qurayshi Z'
@@ -14,12 +20,6 @@ design: '後ろ向き症例集積'
 n: 28
 domain_ja: '頭頸部再建'
 topic_ja: '頭頸部再建 一般'
-pmid: '42839736'
-pmcid: ''
-doi: '10.1002/hed.70502'
-published_online: '2026-10-06'
-zotero_item_key: '2LH7MDWF'
-domain: head_neck
 ---
 > [!Data]
 > **PDF**

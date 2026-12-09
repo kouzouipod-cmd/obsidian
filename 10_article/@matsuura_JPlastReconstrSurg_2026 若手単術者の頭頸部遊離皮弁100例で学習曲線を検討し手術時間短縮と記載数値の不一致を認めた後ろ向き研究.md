@@ -5,6 +5,12 @@ citekey: "matsuura_JPlastReconstrSurg_2026"
 dateread: '2026-10-09'
 read: false
 topic: head_neck_general
+pmid: '42835189'
+pmcid: 'PMC13635415'
+doi: '10.53045/jprs.2025-0104'
+published_online: '2026-01-23'
+zotero_item_key: 'YVVIQT66'
+domain: head_neck
 title_ja: '若手単術者の頭頸部遊離皮弁100例で学習曲線を検討し手術時間短縮と記載数値の不一致を認めた後ろ向き研究'
 title: 'Learning Curve and Technical Strategies in 100 Consecutive Head and Neck Free-Flap Reconstructions by an Early-Career Plastic Surgeon'
 first_author: 'Matsuura N'
@@ -14,12 +20,6 @@ design: '単術者後ろ向きコホート研究'
 n: 100
 domain_ja: '頭頸部再建'
 topic_ja: '頭頸部再建 一般'
-pmid: '42835189'
-pmcid: 'PMC13635415'
-doi: '10.53045/jprs.2025-0104'
-published_online: '2026-01-23'
-zotero_item_key: 'YVVIQT66'
-domain: head_neck
 ---
 > [!Data]
 > **PDF**

@@ -5,6 +5,12 @@ citekey: "garajei_JPRASOpen_2026"
 dateread: '2026-10-09'
 read: false
 topic: head_neck_general
+pmid: '42835475'
+pmcid: 'PMC13635401'
+doi: '10.1016/j.jpra.2026.09.013'
+published_online: '2026-09-16'
+zotero_item_key: 'PSHS5MGK'
+domain: head_neck
 title_ja: '下口唇全切除後の前腕皮弁から真皮スリングを採取し2年の口腔機能と生活の質を評価した1例報告'
 title: 'Dermal sling as an alternative to palmaris longus tendon suspension in radial forearm flap lower lip reconstruction: A case report'
 first_author: 'Garajei A'
@@ -14,12 +20,6 @@ design: '症例報告'
 n: 1
 domain_ja: '頭頸部再建'
 topic_ja: '頭頸部再建 一般'
-pmid: '42835475'
-pmcid: 'PMC13635401'
-doi: '10.1016/j.jpra.2026.09.013'
-published_online: '2026-09-16'
-zotero_item_key: 'PSHS5MGK'
-domain: head_neck
 ---
 > [!Data]
 > **PDF**

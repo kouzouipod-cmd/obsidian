@@ -5,6 +5,12 @@ citekey: "agolli_ClinTranslRadiatOncol_2027"
 dateread: '2026-10-04'
 read: false
 topic: head_neck_general
+pmid: '42828129'
+pmcid: 'PMC13631610'
+doi: '10.1016/j.ctro.2026.101288'
+published_online: '2026-09-10'
+zotero_item_key: 'WRYHS55Y'
+domain: head_neck
 title_ja: '局所進行咽頭・喉頭癌の手術＋術後照射と根治照射を122例で比較した傾向スコア研究'
 title: 'Surgery followed by adjuvant radiotherapy versus definitive radiotherapy for locally advanced squamous cell carcinoma of the pharynx and larynx: a propensity score-matched analysis.'
 first_author: 'Agolli L'
@@ -14,12 +20,6 @@ design: '単施設後ろ向き傾向スコア対応研究'
 n: 122
 domain_ja: '頭頸部再建'
 topic_ja: '頭頸部再建 一般'
-pmid: '42828129'
-pmcid: 'PMC13631610'
-doi: '10.1016/j.ctro.2026.101288'
-published_online: '2026-09-10'
-zotero_item_key: 'WRYHS55Y'
-domain: head_neck
 ---
 > [!Data]
 > **PDF**

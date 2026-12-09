@@ -5,20 +5,20 @@ citekey: "kondo_JPlastReconstrAesthetSurg_2025"
 dateread: '2026-10-07'
 read: false
 topic: head_neck_general
-title_ja: '遊離空腸移植78例の術中写真で空腸動静脈の位置関係と受容血管を検討した後ろ向き研究'
-title: 'Jejunal artery and vein positioning in free jejunal transfer: Surgical considerations and clinical implications'
-first_author: 'Kondo A'
-year: 2025
-journal: 'J Plast Reconstr Aesthet Surg'
-design: '後ろ向き解剖学的コホート研究'
-n: 78
-domain_ja: '頭頸部再建'
-topic_ja: '頭頸部再建 一般'
 pmid: '39709877'
 doi: '10.1016/j.bjps.2024.11.058'
 published_online: '2024-11-29'
 zotero_item_key: '5H67ES8K'
 domain: head_neck
+title_ja: '遊離空腸移植78例の術中写真で空腸動静脈の位置関係と受容血管を検討した後ろ向き研究'
+title: 'Jejunal artery and vein positioning in free jejunal transfer: Surgical considerations and clinical implications'
+first_author: 'Kondo A'
+year: 2025
+journal: 'J Plast Reconstr Aesthet Surg'
+design: 'Retrospective anatomical cohort study'
+n: 78
+domain_ja: '頭頸部再建'
+topic_ja: '頭頸部再建 一般'
 ---
 > [!Data]
 > **PDF**

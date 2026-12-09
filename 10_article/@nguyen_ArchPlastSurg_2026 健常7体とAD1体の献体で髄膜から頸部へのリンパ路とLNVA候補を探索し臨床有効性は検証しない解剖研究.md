@@ -5,6 +5,12 @@ citekey: "nguyen_ArchPlastSurg_2026"
 dateread: '2026-10-09'
 read: false
 topic: head_neck_general
+pmid: '42835887'
+pmcid: 'PMC13638242'
+doi: '10.1055/a-2897-0477'
+published_online: '2026-08-21'
+zotero_item_key: 'Z6JPM7B9'
+domain: head_neck
 title_ja: '健常7体とAD1体の献体で髄膜から頸部へのリンパ路とLNVA候補を探索し臨床有効性は検証しない解剖研究'
 title: 'Mapping Lymphatic Drainage from the Human Brain to the Head and Neck: Potential Surgical Implications for Dementia'
 first_author: 'Nguyen DH'
@@ -14,12 +20,6 @@ design: '探索的献体解剖研究'
 n: 8
 domain_ja: '頭頸部再建'
 topic_ja: '頭頸部再建 一般'
-pmid: '42835887'
-pmcid: 'PMC13638242'
-doi: '10.1055/a-2897-0477'
-published_online: '2026-08-21'
-zotero_item_key: 'Z6JPM7B9'
-domain: head_neck
 ---
 > [!Data]
 > **PDF**
