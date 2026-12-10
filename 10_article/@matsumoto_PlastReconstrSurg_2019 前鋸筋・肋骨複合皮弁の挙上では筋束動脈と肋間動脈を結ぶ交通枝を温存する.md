@@ -22,6 +22,7 @@ topic_ja: 'マイクロサージャリー・皮弁 一般（領域横断）'
 > https://doi.org/10.1097/PRS.0000000000005087
 
 # 1 AI要約
+![[90_attachments/matsumoto_PlastReconstrSurg_2019/infographic.png]]
 
 
 ## 要約
